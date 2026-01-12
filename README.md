@@ -29,11 +29,11 @@ To get more help on the Angular CLI use `ng help` or go check out the [Angular C
 ## Images
 
 
-![algo](images-ejecucion/como-se-ve.png)
-![lista](images-ejecucion/listas-scroll.png)
-![algo](images-ejecucion/modal.png)
-![algo](images-ejecucion/tiene-login.png)
-![algo](images-ejecucion/una-tabla.png)
+![algo](imagenes-ejecucion/como-se-ve.png)
+![lista](imagenes-ejecucion/listas-scroll.png)
+![algo](imagenes-ejecucion/modal.png)
+![algo](imagenes-ejecucion/tiene-login.png)
+![algo](imagenes-ejecucion/una-tabla.png)
 
 
 
