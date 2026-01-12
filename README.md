@@ -25,3 +25,17 @@ Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To u
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+
+## Images
+
+
+![algo](images.ejecucion/como-se-ve.png)
+![lista](images.ejecucion/listas-scroll.png)
+![algo](images.ejecucion/modal.png)
+![algo](images.ejecucion/tiene-login.png)
+![algo](images.ejecucion/una-tabla.png)
+
+
+
+
+
